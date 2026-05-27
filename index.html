@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Olguin Propiedades - Venta de parcelas agrícolas y forestales exclusivas de 5.000 m² con ROL propio en la Región de O'Higgins y Lago Rapel. Encuentra tu terreno ideal hoy.">
+    <meta name="keywords" content="olguin propiedades, parcelas lago rapel, parcelas las cabras, terrenos o'higgins, parcelas baratas chile, parcelas rol propio, llanos del aromo, lomas de karelia">
+    <meta name="author" content="Catapaz">
+    
+    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+    <!-- Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/styles.v3.css">
+
+    <title>Olguin Propiedades - Parcelas y Terrenos en el Lago Rapel</title>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <img src="assets/img/logoop1.png" alt="Olguin Propiedades">
+                <span class="nav__logo-text">Olguin Propiedades</span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active-link">Inicio</a></li>
+                    <li class="nav__item"><a href="#popular" class="nav__link">Parcelas</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">Nosotros</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contacto</a></li>
+                </ul>
+
+                <div class="nav__close" id="nav-close">
+                    <i class='bx bx-x'></i>
+                </div>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class='bx bx-grid-alt'></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="main">
+        <!-- Home / Hero -->
+        <section class="home" id="home">
+            <div class="home__container container">
+                <div class="home__data">
+                    <h1 class="home__title">
+                        Venta de Parcelas <br> y Propiedades Exclusivas
+                    </h1>
+                    <p class="home__description">
+                        Descubre nuestra selección de terrenos, casas de lujo y oportunidades únicas en el Lago Rapel y
+                        la Sexta Región. <br>
+                        En <b>Olguin Propiedades</b>, conectamos tus sueños con el lugar perfecto.
+                    </p>
+                    <a href="#popular" class="button">Ver Catálogo Completo</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Properties -->
+        <section class="section" id="popular">
+            <div class="container">
+                <span class="section__subtitle">Oportunidades Exclusivas</span>
+                <h2 class="section__title">Nuestros Proyectos<span>.</span></h2>
+                
+                <!-- Search & Filter Toolbar -->
+                <div class="search-toolbar">
+                    <div class="search-toolbar__inner">
+                        <div class="search-toolbar__input-wrap">
+                            <i class='bx bx-search search-toolbar__icon'></i>
+                            <input type="text" id="search-input" class="search-toolbar__input" placeholder="Buscar por nombre, ubicación..." autocomplete="off">
+                            <button id="search-clear" class="search-toolbar__clear" style="display:none;" aria-label="Limpiar búsqueda">
+                                <i class='bx bx-x'></i>
+                            </button>
+                        </div>
+                        <div class="search-toolbar__dropdown-wrap">
+                            <select id="filter-dropdown" class="search-toolbar__select">
+                                <option value="all">Todos los tipos</option>
+                                <option value="parcela">Parcelas</option>
+                                <option value="casa">Casas</option>
+                                <option value="terreno">Terrenos</option>
+                            </select>
+                            <i class='bx bx-chevron-down search-toolbar__chevron'></i>
+                        </div>
+                    </div>
+                    <p class="search-toolbar__count" id="results-count"></p>
+                </div>
+
+                <div class="card-grid" id="property-grid">
+                    <!-- Cards will be injected here by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section class="section about" id="about">
+            <div class="about__container container grid">
+                <div class="about__img">
+                    <img src="assets/img/qnesmomos.jpg" alt="Quiénes Somos - Olguin Propiedades" style="width: 100%; border-radius: 0.5rem;">
+                </div>
+
+                <div class="about__data">
+                    <span class="section__subtitle">Sobre Nosotros</span>
+                    <h2 class="section__title" style="text-align: left;">Experiencia y Confianza<span>.</span></h2>
+                    <p class="about__description">
+                        En <b>Olguin Propiedades</b>, somos expertos en la región de O'Higgins y el Lago Rapel.
+                        Nos dedicamos a conectar personas con su lugar ideal, ofreciendo asesoría transparente y
+                        personalizada en cada paso del camino.
+                    </p>
+                    <p class="about__description">
+                        Más que vender terrenos, construimos relaciones de confianza. Nuestro compromiso es tu
+                        satisfacción y el desarrollo sostenible de nuestra comunidad.
+                    </p>
+                    <a href="#contact" class="button">Contáctanos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="contact section" id="contact">
+            <div class="contact__container container">
+                <div style="text-align: center; margin-bottom: 3rem;">
+                    <span class="section__subtitle">Conversemos</span>
+                    <h2 class="section__title" style="margin-bottom: 1rem;">¿Listo para Invertir?<span>.</span></h2>
+                    <p class="contact__description">Agenda una visita o resuelve tus dudas con nuestro equipo.</p>
+                </div>
+
+                <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem;">
+                    <!-- Form -->
+                    <form action="" class="contact__form" id="contact-form">
+                        <input type="text" id="contact-name" placeholder="Nombre completo" class="contact__input" required>
+                        <input type="email" id="contact-email" placeholder="Correo electrónico" class="contact__input" required>
+                        <textarea rows="5" id="contact-message" placeholder="Mensaje para consultar..." class="contact__input"
+                            style="height: auto; resize: none;" required></textarea>
+                        <button type="submit" class="button" style="width: 100%;">Consultar por WhatsApp</button>
+                    </form>
+
+                    <!-- Contact Info -->
+                    <div>
+                        <div class="contact__item" style="margin-bottom: 2rem;">
+                            <i class='bx bxs-phone-call contact__icon'></i>
+                            <h3 class="contact__card-title">Teléfono</h3>
+                            <p>+56 9 3244 6513</p>
+                        </div>
+                        <div class="contact__item" style="margin-bottom: 2rem;">
+                            <i class='bx bxl-whatsapp contact__icon'></i>
+                            <h3 class="contact__card-title">WhatsApp</h3>
+                            <p>Despacho inmediato</p>
+                        </div>
+                        <div class="contact__item">
+                            <i class='bx bxs-envelope contact__icon'></i>
+                            <h3 class="contact__card-title">Email</h3>
+                            <p>olguind.propiedades@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__grid">
+                <!-- Brand Column -->
+                <div class="footer__brand">
+                    <a href="#home" class="footer__logo">
+                        <img src="assets/img/logoop3.png" alt="Logo Olguin Propiedades">
+                    </a>
+                    <p class="footer__brand-desc">
+                        Expertos en parcelas y terrenos en la Región de O'Higgins y Lago Rapel. Conectamos tus sueños con el lugar perfecto.
+                    </p>
+                    <div class="footer__social">
+                        <a href="https://www.facebook.com/Olguin.propiedades1/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class='bx bxl-facebook-circle'></i>
+                        </a>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class='bx bxl-instagram-alt'></i>
+                        </a>
+                        <a href="https://wa.me/56932446513" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <i class='bx bxl-whatsapp'></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="footer__col">
+                    <h4 class="footer__col-title">Navegación</h4>
+                    <ul class="footer__col-links">
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#popular">Propiedades</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Projects Column -->
+                <div class="footer__col">
+                    <h4 class="footer__col-title">Proyectos</h4>
+                    <ul class="footer__col-links">
+                        <li><a href="#popular">Llanos del Aromo</a></li>
+                        <li><a href="#popular">Lomas de Karelia</a></li>
+                        <li><a href="#popular">Pirkas de Karelia</a></li>
+                        <li><a href="#popular">Plallauquén</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="footer__col">
+                    <h4 class="footer__col-title">Contacto</h4>
+                    <ul class="footer__col-links footer__col-links--contact">
+                        <li>
+                            <i class='bx bxs-phone-call'></i>
+                            <a href="tel:+56932446513">+56 9 3244 6513</a>
+                        </li>
+                        <li>
+                            <i class='bx bxs-envelope'></i>
+                            <a href="mailto:olguind.propiedades@gmail.com">olguind.propiedades@gmail.com</a>
+                        </li>
+                        <li>
+                            <i class='bx bxs-map'></i>
+                            <span>Región de O'Higgins, Chile</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <div class="container footer__bottom-inner" style="justify-content: center;">
+                <span class="footer__copy"><a href="https://catapaz-erp.app/" target="_blank" class="footer__copy-link">Catapaz</a> &copy; 2026. Todos los derechos reservados.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Property Modal -->
+    <div class="modal-backdrop" id="property-modal">
+        <div class="modal-content">
+            <span class="modal-close" id="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-grid">
+                    <div class="modal-img-container">
+                        <div class="swiper mySwiperModal">
+                            <div class="swiper-wrapper" id="modal-swiper-wrapper"></div>
+                            <div class="swiper-button-next"></div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                    <div class="modal-info">
+                        <h2 class="modal-title" id="modal-title"></h2>
+                        <p class="modal-price" id="modal-price"></p>
+                        <div class="modal-features" id="modal-features"></div>
+                        <p class="modal-description" id="modal-desc"></p>
+                        
+                        <!-- Video Recorrido Container -->
+                        <div class="modal-video-container" id="modal-video-container" style="display: none;">
+                            <h4 style="margin-bottom: 0.75rem; font-family: var(--body-font); font-size: var(--small-font-size); font-weight: 600; text-transform: uppercase; color: var(--title-color);">Video Recorrido</h4>
+                            <div class="modal-video-wrapper">
+                                <iframe id="modal-video" src="" frameborder="0" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                        
+                        <div class="modal-actions">
+                            <a href="#" id="modal-whatsapp" class="button" target="_blank">
+                                <i class='bx bxl-whatsapp'></i> Consultar por WhatsApp
+                            </a>
+                            <a href="#" id="modal-blueprint" class="button button--secondary" target="_blank">
+                                <i class='bx bx-download'></i> Descargar Plano
+                            </a>
+                            <a href="#" id="modal-map" class="button button--ghost" target="_blank">
+                                <i class='bx bx-map'></i> Ver Mapa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Up -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class='bx bx-chevrons-up'></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="assets/js/scrollreveal.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script type="module" src="assets/js/main.js?v=2.9"></script>
+</body>
+
+</html>
